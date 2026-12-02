@@ -24,6 +24,8 @@ struct ContentView: View {
                 switch viewModel.loadState {
                 case .loading:
                     ProgressView()
+                        .tint(Color.ink)
+                        .listRowBackground(Color.paper)
                     
                 case .loaded(let lessons):
                     ForEach(lessons) { lessonValue in
@@ -52,18 +54,21 @@ struct ContentView: View {
                             }
                         }
                         .padding(8) // Gives the background breathing room around your text
-                        .background(Color.fill) // Replace with your custom color
-                        .clipShape(RoundedRectangle(cornerRadius: 8))
-                        .listRowBackground(Color.fill) // fills the List cell behind the row, including its insets
+                        .listRowBackground(Color.paper)
+                        .listRowSeparatorTint(Color.line)
                     }
                     
                     
                 case .error(let error):
                 Text(error)
-                    .foregroundStyle(.signal)
+                    .foregroundStyle(Color.signalText)
+                    .listRowBackground(Color.paper)
                 }
             }
             
+            .listStyle(.plain)
+            .scrollContentBackground(.hidden)
+            .background(Color.paper)
             .navigationTitle("All Lessons")
             .task {
                 await viewModel.getLessons()

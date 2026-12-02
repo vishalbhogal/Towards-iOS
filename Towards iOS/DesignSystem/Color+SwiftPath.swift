@@ -18,7 +18,12 @@ import SwiftUI
 extension Color {
     /// Small red text on white (5:1 contrast). Use signal only for fills,
     /// type 24pt and up, or anything on ink.
-    static let signalText = Color(red: 0xC6 / 255, green: 0x2A / 255, blue: 0x12 / 255)
+    /// Light: #C62A12 on paper. Dark: #FF5A3C, so it stays readable on ink.
+    static let signalText = Color(uiColor: UIColor { traits in
+        traits.userInterfaceStyle == .dark
+            ? UIColor(red: 0xFF / 255, green: 0x5A / 255, blue: 0x3C / 255, alpha: 1)
+            : UIColor(red: 0xC6 / 255, green: 0x2A / 255, blue: 0x12 / 255, alpha: 1)
+    })
 }
 
 extension ShapeStyle where Self == Color {
