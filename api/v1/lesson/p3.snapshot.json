@@ -1,0 +1,28 @@
+{
+  "id": "p3.snapshot",
+  "number": 5,
+  "phaseNumber": 3,
+  "phaseTitle": "Persistence and testing",
+  "title": "Previews as tests",
+  "meta": "Testing · Demo",
+  "minutes": 6,
+  "body": "Previews for every state double as a quick visual test of loading, empty, error and loaded screens.",
+  "codeSample": "#Preview(\"Error\") {\n    LessonList(service: FailingService())\n}",
+  "keyPoints": [
+    "One preview per state",
+    "Include dark mode and large text",
+    "Fakes make previews instant"
+  ],
+  "heroImageURL": "https://picsum.photos/seed/p3-snapshot/1200/800?grayscale",
+  "gallery": [
+    "https://picsum.photos/seed/p3-snapshot-1/400/400?grayscale",
+    "https://picsum.photos/seed/p3-snapshot-2/400/400?grayscale",
+    "https://picsum.photos/seed/p3-snapshot-3/400/400?grayscale",
+    "https://picsum.photos/seed/p3-snapshot-4/400/400?grayscale",
+    "https://picsum.photos/seed/p3-snapshot-5/400/400?grayscale",
+    "https://picsum.photos/seed/p3-snapshot-6/400/400?grayscale",
+    "https://picsum.photos/seed/p3-snapshot-7/400/400?grayscale",
+    "https://picsum.photos/seed/p3-snapshot-8/400/400?grayscale",
+    "https://picsum.photos/seed/p3-snapshot-9/400/400?grayscale"
+  ]
+}

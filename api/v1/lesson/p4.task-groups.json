@@ -1,0 +1,28 @@
+{
+  "id": "p4.task-groups",
+  "number": 3,
+  "phaseNumber": 4,
+  "phaseTitle": "Concurrency and quality",
+  "title": "Task groups",
+  "meta": "Concurrency · Demo",
+  "minutes": 10,
+  "body": "withThrowingTaskGroup runs many child tasks in parallel and collects their results as they finish.",
+  "codeSample": "try await withThrowingTaskGroup(of: (Int, Lesson).self) { group in\n    for (i, id) in ids.enumerated() { group.addTask { (i, try await fetch(id)) } }\n    return try await group.reduce(into: []) { $0.append($1) }\n}",
+  "keyPoints": [
+    "Results arrive in completion order",
+    "Carry an index to keep order",
+    "Cancel all children by throwing"
+  ],
+  "heroImageURL": "https://picsum.photos/seed/p4-task-groups/1200/800?grayscale",
+  "gallery": [
+    "https://picsum.photos/seed/p4-task-groups-1/400/400?grayscale",
+    "https://picsum.photos/seed/p4-task-groups-2/400/400?grayscale",
+    "https://picsum.photos/seed/p4-task-groups-3/400/400?grayscale",
+    "https://picsum.photos/seed/p4-task-groups-4/400/400?grayscale",
+    "https://picsum.photos/seed/p4-task-groups-5/400/400?grayscale",
+    "https://picsum.photos/seed/p4-task-groups-6/400/400?grayscale",
+    "https://picsum.photos/seed/p4-task-groups-7/400/400?grayscale",
+    "https://picsum.photos/seed/p4-task-groups-8/400/400?grayscale",
+    "https://picsum.photos/seed/p4-task-groups-9/400/400?grayscale"
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "page": 2,
+  "totalPages": 3,
+  "totalLessons": 33,
+  "nextPage": "https://raw.githubusercontent.com/vishalbhogal/Towards-iOS/claude/project-thread-0otn83/api/v1/lessons/page-3.json",
+  "lessons": [
+    {
+      "id": "p3.swiftdata",
+      "number": 1,
+      "phaseNumber": 3,
+      "phaseTitle": "Persistence and testing",
+      "title": "SwiftData basics",
+      "meta": "Persistence · Demo",
+      "minutes": 10,
+      "thumbnailURL": "https://picsum.photos/seed/p3-swiftdata/200/200?grayscale"
+    },
+    {
+      "id": "p3.appstorage",
+      "number": 2,
+      "phaseNumber": 3,
+      "phaseTitle": "Persistence and testing",
+      "title": "@AppStorage settings",
+      "meta": "Persistence · Demo",
+      "minutes": 5,
+      "thumbnailURL": "https://picsum.photos/seed/p3-appstorage/200/200?grayscale"
+    },
+    {
+      "id": "p3.swift-testing",
+      "number": 3,
+      "phaseNumber": 3,
+      "phaseTitle": "Persistence and testing",
+      "title": "Swift Testing",
+      "meta": "Testing · Demo",
+      "minutes": 9,
+      "thumbnailURL": "https://picsum.photos/seed/p3-swift-testing/200/200?grayscale"
+    },
+    {
+      "id": "p3.fakes",
+      "number": 4,
+      "phaseNumber": 3,
+      "phaseTitle": "Persistence and testing",
+      "title": "Fakes and injection",
+      "meta": "Testing · Reading",
+      "minutes": 7,
+      "thumbnailURL": "https://picsum.photos/seed/p3-fakes/200/200?grayscale"
+    },
+    {
+      "id": "p3.snapshot",
+      "number": 5,
+      "phaseNumber": 3,
+      "phaseTitle": "Persistence and testing",
+      "title": "Previews as tests",
+      "meta": "Testing · Demo",
+      "minutes": 6,
+      "thumbnailURL": "https://picsum.photos/seed/p3-snapshot/200/200?grayscale"
+    },
+    {
+      "id": "p4.async-await",
+      "number": 1,
+      "phaseNumber": 4,
+      "phaseTitle": "Concurrency and quality",
+      "title": "async/await",
+      "meta": "Concurrency · Demo",
+      "minutes": 8,
+      "thumbnailURL": "https://picsum.photos/seed/p4-async-await/200/200?grayscale"
+    },
+    {
+      "id": "p4.main-actor",
+      "number": 2,
+      "phaseNumber": 4,
+      "phaseTitle": "Concurrency and quality",
+      "title": "@MainActor",
+      "meta": "Concurrency · Reading",
+      "minutes": 8,
+      "thumbnailURL": "https://picsum.photos/seed/p4-main-actor/200/200?grayscale"
+    },
+    {
+      "id": "p4.task-groups",
+      "number": 3,
+      "phaseNumber": 4,
+      "phaseTitle": "Concurrency and quality",
+      "title": "Task groups",
+      "meta": "Concurrency · Demo",
+      "minutes": 10,
+      "thumbnailURL": "https://picsum.photos/seed/p4-task-groups/200/200?grayscale"
+    },
+    {
+      "id": "p4.actors",
+      "number": 4,
+      "phaseNumber": 4,
+      "phaseTitle": "Concurrency and quality",
+      "title": "Actors",
+      "meta": "Concurrency · Demo",
+      "minutes": 9,
+      "thumbnailURL": "https://picsum.photos/seed/p4-actors/200/200?grayscale"
+    },
+    {
+      "id": "p4.cancellation",
+      "number": 5,
+      "phaseNumber": 4,
+      "phaseTitle": "Concurrency and quality",
+      "title": "Cancellation",
+      "meta": "Concurrency · Reading",
+      "minutes": 7,
+      "thumbnailURL": "https://picsum.photos/seed/p4-cancellation/200/200?grayscale"
+    },
+    {
+      "id": "p4.instruments",
+      "number": 6,
+      "phaseNumber": 4,
+      "phaseTitle": "Concurrency and quality",
+      "title": "Finding leaks",
+      "meta": "Quality · Demo",
+      "minutes": 9,
+      "thumbnailURL": "https://picsum.photos/seed/p4-instruments/200/200?grayscale"
+    },
+    {
+      "id": "p5.lazy-stacks",
+      "number": 1,
+      "phaseNumber": 5,
+      "phaseTitle": "Advanced SwiftUI",
+      "title": "Lazy stacks and grids",
+      "meta": "Performance · Demo",
+      "minutes": 8,
+      "thumbnailURL": "https://picsum.photos/seed/p5-lazy-stacks/200/200?grayscale"
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "page": 3,
+  "totalPages": 3,
+  "totalLessons": 33,
+  "nextPage": null,
+  "lessons": [
+    {
+      "id": "p5.identity",
+      "number": 2,
+      "phaseNumber": 5,
+      "phaseTitle": "Advanced SwiftUI",
+      "title": "View identity",
+      "meta": "Performance · Reading",
+      "minutes": 9,
+      "thumbnailURL": "https://picsum.photos/seed/p5-identity/200/200?grayscale"
+    },
+    {
+      "id": "p5.animations",
+      "number": 3,
+      "phaseNumber": 5,
+      "phaseTitle": "Advanced SwiftUI",
+      "title": "Animations and transitions",
+      "meta": "Motion · Demo",
+      "minutes": 8,
+      "thumbnailURL": "https://picsum.photos/seed/p5-animations/200/200?grayscale"
+    },
+    {
+      "id": "p5.custom-layout",
+      "number": 4,
+      "phaseNumber": 5,
+      "phaseTitle": "Advanced SwiftUI",
+      "title": "The Layout protocol",
+      "meta": "Layout · Demo",
+      "minutes": 11,
+      "thumbnailURL": "https://picsum.photos/seed/p5-custom-layout/200/200?grayscale"
+    },
+    {
+      "id": "p5.images",
+      "number": 5,
+      "phaseNumber": 5,
+      "phaseTitle": "Advanced SwiftUI",
+      "title": "Images at scale",
+      "meta": "Performance · Demo",
+      "minutes": 9,
+      "thumbnailURL": "https://picsum.photos/seed/p5-images/200/200?grayscale"
+    },
+    {
+      "id": "p6.accessibility",
+      "number": 1,
+      "phaseNumber": 6,
+      "phaseTitle": "Production and release",
+      "title": "Accessibility pass",
+      "meta": "Release · Checklist",
+      "minutes": 7,
+      "thumbnailURL": "https://picsum.photos/seed/p6-accessibility/200/200?grayscale"
+    },
+    {
+      "id": "p6.localization",
+      "number": 2,
+      "phaseNumber": 6,
+      "phaseTitle": "Production and release",
+      "title": "String catalogs",
+      "meta": "Release · Demo",
+      "minutes": 6,
+      "thumbnailURL": "https://picsum.photos/seed/p6-localization/200/200?grayscale"
+    },
+    {
+      "id": "p6.config",
+      "number": 3,
+      "phaseNumber": 6,
+      "phaseTitle": "Production and release",
+      "title": "Build configs and secrets",
+      "meta": "Release · Reading",
+      "minutes": 7,
+      "thumbnailURL": "https://picsum.photos/seed/p6-config/200/200?grayscale"
+    },
+    {
+      "id": "p6.testflight",
+      "number": 4,
+      "phaseNumber": 6,
+      "phaseTitle": "Production and release",
+      "title": "TestFlight",
+      "meta": "Release · Checklist",
+      "minutes": 6,
+      "thumbnailURL": "https://picsum.photos/seed/p6-testflight/200/200?grayscale"
+    },
+    {
+      "id": "p6.app-store",
+      "number": 5,
+      "phaseNumber": 6,
+      "phaseTitle": "Production and release",
+      "title": "Shipping to the App Store",
+      "meta": "Release · Checklist",
+      "minutes": 8,
+      "thumbnailURL": "https://picsum.photos/seed/p6-app-store/200/200?grayscale"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "p4.main-actor",
+  "number": 2,
+  "phaseNumber": 4,
+  "phaseTitle": "Concurrency and quality",
+  "title": "@MainActor",
+  "meta": "Concurrency · Reading",
+  "minutes": 8,
+  "body": "@MainActor guarantees UI state is only touched on the main thread; slow work moves off it with @concurrent or nonisolated.",
+  "codeSample": "@MainActor @Observable final class ViewModel { }",
+  "keyPoints": [
+    "Put view models on the main actor",
+    "Do heavy work off it",
+    "The compiler checks it in Swift 6"
+  ],
+  "heroImageURL": "https://picsum.photos/seed/p4-main-actor/1200/800?grayscale",
+  "gallery": [
+    "https://picsum.photos/seed/p4-main-actor-1/400/400?grayscale",
+    "https://picsum.photos/seed/p4-main-actor-2/400/400?grayscale",
+    "https://picsum.photos/seed/p4-main-actor-3/400/400?grayscale",
+    "https://picsum.photos/seed/p4-main-actor-4/400/400?grayscale",
+    "https://picsum.photos/seed/p4-main-actor-5/400/400?grayscale",
+    "https://picsum.photos/seed/p4-main-actor-6/400/400?grayscale",
+    "https://picsum.photos/seed/p4-main-actor-7/400/400?grayscale",
+    "https://picsum.photos/seed/p4-main-actor-8/400/400?grayscale",
+    "https://picsum.photos/seed/p4-main-actor-9/400/400?grayscale"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "p1.lists",
+  "number": 4,
+  "phaseNumber": 1,
+  "phaseTitle": "Foundations",
+  "title": "Lists and identity",
+  "meta": "Collections · Demo",
+  "minutes": 7,
+  "body": "List and ForEach build rows from a collection. Each element needs a stable identity so SwiftUI can match rows between updates.",
+  "codeSample": "List(phase.lessons) { lesson in\n    LessonRow(lesson: lesson)\n}",
+  "keyPoints": [
+    "Identifiable gives each element a stable id",
+    "Stable ids keep row state and animations correct",
+    "Never use array indices or fresh UUIDs as ids for changing data"
+  ],
+  "heroImageURL": "https://picsum.photos/seed/p1-lists/1200/800?grayscale",
+  "gallery": [
+    "https://picsum.photos/seed/p1-lists-1/400/400?grayscale",
+    "https://picsum.photos/seed/p1-lists-2/400/400?grayscale",
+    "https://picsum.photos/seed/p1-lists-3/400/400?grayscale",
+    "https://picsum.photos/seed/p1-lists-4/400/400?grayscale",
+    "https://picsum.photos/seed/p1-lists-5/400/400?grayscale",
+    "https://picsum.photos/seed/p1-lists-6/400/400?grayscale",
+    "https://picsum.photos/seed/p1-lists-7/400/400?grayscale",
+    "https://picsum.photos/seed/p1-lists-8/400/400?grayscale",
+    "https://picsum.photos/seed/p1-lists-9/400/400?grayscale"
+  ]
+}

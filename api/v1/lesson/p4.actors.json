@@ -1,0 +1,28 @@
+{
+  "id": "p4.actors",
+  "number": 4,
+  "phaseNumber": 4,
+  "phaseTitle": "Concurrency and quality",
+  "title": "Actors",
+  "meta": "Concurrency · Demo",
+  "minutes": 9,
+  "body": "An actor protects its mutable state so only one task touches it at a time. Watch out for reentrancy after each await.",
+  "codeSample": "actor ImageLoader {\n    private var cache: [URL: UIImage] = [:]\n}",
+  "keyPoints": [
+    "Serial access to state",
+    "Reentrant across await",
+    "Great for caches and counters"
+  ],
+  "heroImageURL": "https://picsum.photos/seed/p4-actors/1200/800?grayscale",
+  "gallery": [
+    "https://picsum.photos/seed/p4-actors-1/400/400?grayscale",
+    "https://picsum.photos/seed/p4-actors-2/400/400?grayscale",
+    "https://picsum.photos/seed/p4-actors-3/400/400?grayscale",
+    "https://picsum.photos/seed/p4-actors-4/400/400?grayscale",
+    "https://picsum.photos/seed/p4-actors-5/400/400?grayscale",
+    "https://picsum.photos/seed/p4-actors-6/400/400?grayscale",
+    "https://picsum.photos/seed/p4-actors-7/400/400?grayscale",
+    "https://picsum.photos/seed/p4-actors-8/400/400?grayscale",
+    "https://picsum.photos/seed/p4-actors-9/400/400?grayscale"
+  ]
+}

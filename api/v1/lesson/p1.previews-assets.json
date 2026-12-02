@@ -1,0 +1,28 @@
+{
+  "id": "p1.previews-assets",
+  "number": 7,
+  "phaseNumber": 1,
+  "phaseTitle": "Foundations",
+  "title": "Previews and assets",
+  "meta": "Tooling · Reading",
+  "minutes": 5,
+  "body": "#Preview renders a view in Xcode without running the app. The asset catalog holds colors and images with light and dark variants.",
+  "codeSample": "#Preview(\"Dark, large text\") {\n    LessonRow(lesson: .sample)\n        .preferredColorScheme(.dark)\n        .dynamicTypeSize(.accessibility3)\n}",
+  "keyPoints": [
+    "Previews need sample data, so keep Lesson.sample handy",
+    "Check dark mode and large text in previews, not only on a device",
+    "Asset catalog colors switch automatically between light and dark"
+  ],
+  "heroImageURL": "https://picsum.photos/seed/p1-previews-assets/1200/800?grayscale",
+  "gallery": [
+    "https://picsum.photos/seed/p1-previews-assets-1/400/400?grayscale",
+    "https://picsum.photos/seed/p1-previews-assets-2/400/400?grayscale",
+    "https://picsum.photos/seed/p1-previews-assets-3/400/400?grayscale",
+    "https://picsum.photos/seed/p1-previews-assets-4/400/400?grayscale",
+    "https://picsum.photos/seed/p1-previews-assets-5/400/400?grayscale",
+    "https://picsum.photos/seed/p1-previews-assets-6/400/400?grayscale",
+    "https://picsum.photos/seed/p1-previews-assets-7/400/400?grayscale",
+    "https://picsum.photos/seed/p1-previews-assets-8/400/400?grayscale",
+    "https://picsum.photos/seed/p1-previews-assets-9/400/400?grayscale"
+  ]
+}

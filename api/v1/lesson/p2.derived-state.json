@@ -1,0 +1,28 @@
+{
+  "id": "p2.derived-state",
+  "number": 4,
+  "phaseNumber": 2,
+  "phaseTitle": "Data flow",
+  "title": "Derived state",
+  "meta": "State · Reading",
+  "minutes": 6,
+  "body": "Anything you can compute from existing state should be computed, not stored, so it can never drift.",
+  "codeSample": "var visible: [Lesson] {\n    lessons.filter { $0.title.localizedCaseInsensitiveContains(query) }\n}",
+  "keyPoints": [
+    "Store the source, compute the rest",
+    "Sort once, filter on read",
+    "Fewer properties means fewer bugs"
+  ],
+  "heroImageURL": "https://picsum.photos/seed/p2-derived-state/1200/800?grayscale",
+  "gallery": [
+    "https://picsum.photos/seed/p2-derived-state-1/400/400?grayscale",
+    "https://picsum.photos/seed/p2-derived-state-2/400/400?grayscale",
+    "https://picsum.photos/seed/p2-derived-state-3/400/400?grayscale",
+    "https://picsum.photos/seed/p2-derived-state-4/400/400?grayscale",
+    "https://picsum.photos/seed/p2-derived-state-5/400/400?grayscale",
+    "https://picsum.photos/seed/p2-derived-state-6/400/400?grayscale",
+    "https://picsum.photos/seed/p2-derived-state-7/400/400?grayscale",
+    "https://picsum.photos/seed/p2-derived-state-8/400/400?grayscale",
+    "https://picsum.photos/seed/p2-derived-state-9/400/400?grayscale"
+  ]
+}

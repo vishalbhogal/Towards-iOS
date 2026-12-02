@@ -1,0 +1,28 @@
+{
+  "id": "p5.identity",
+  "number": 2,
+  "phaseNumber": 5,
+  "phaseTitle": "Advanced SwiftUI",
+  "title": "View identity",
+  "meta": "Performance · Reading",
+  "minutes": 9,
+  "body": "SwiftUI uses identity to decide whether a view is the same one updated or a new one, which resets its state.",
+  "codeSample": "ForEach(lessons, id: \\.id) { LessonRow(lesson: $0) }",
+  "keyPoints": [
+    "Structural vs explicit identity",
+    "Changing id resets @State",
+    "Avoid AnyView in hot paths"
+  ],
+  "heroImageURL": "https://picsum.photos/seed/p5-identity/1200/800?grayscale",
+  "gallery": [
+    "https://picsum.photos/seed/p5-identity-1/400/400?grayscale",
+    "https://picsum.photos/seed/p5-identity-2/400/400?grayscale",
+    "https://picsum.photos/seed/p5-identity-3/400/400?grayscale",
+    "https://picsum.photos/seed/p5-identity-4/400/400?grayscale",
+    "https://picsum.photos/seed/p5-identity-5/400/400?grayscale",
+    "https://picsum.photos/seed/p5-identity-6/400/400?grayscale",
+    "https://picsum.photos/seed/p5-identity-7/400/400?grayscale",
+    "https://picsum.photos/seed/p5-identity-8/400/400?grayscale",
+    "https://picsum.photos/seed/p5-identity-9/400/400?grayscale"
+  ]
+}

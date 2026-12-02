@@ -1,0 +1,28 @@
+{
+  "id": "p1.layout",
+  "number": 2,
+  "phaseNumber": 1,
+  "phaseTitle": "Foundations",
+  "title": "Stacks and layout",
+  "meta": "Layout · Demo",
+  "minutes": 8,
+  "body": "HStack, VStack and ZStack arrange their children. Spacer and frame decide how the free space is shared. ViewThatFits picks the first layout that fits the space offered.",
+  "codeSample": "ViewThatFits {\n    HStack { icon; title }\n    VStack { icon; title }\n}",
+  "keyPoints": [
+    "A parent proposes a size and each child chooses its own",
+    "Spacer expands to fill the free space along the stack's axis",
+    "ViewThatFits uses the first child that fits"
+  ],
+  "heroImageURL": "https://picsum.photos/seed/p1-layout/1200/800?grayscale",
+  "gallery": [
+    "https://picsum.photos/seed/p1-layout-1/400/400?grayscale",
+    "https://picsum.photos/seed/p1-layout-2/400/400?grayscale",
+    "https://picsum.photos/seed/p1-layout-3/400/400?grayscale",
+    "https://picsum.photos/seed/p1-layout-4/400/400?grayscale",
+    "https://picsum.photos/seed/p1-layout-5/400/400?grayscale",
+    "https://picsum.photos/seed/p1-layout-6/400/400?grayscale",
+    "https://picsum.photos/seed/p1-layout-7/400/400?grayscale",
+    "https://picsum.photos/seed/p1-layout-8/400/400?grayscale",
+    "https://picsum.photos/seed/p1-layout-9/400/400?grayscale"
+  ]
+}

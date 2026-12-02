@@ -1,0 +1,28 @@
+{
+  "id": "p1.state-binding",
+  "number": 3,
+  "phaseNumber": 1,
+  "phaseTitle": "Foundations",
+  "title": "State and Binding",
+  "meta": "Data flow · Demo",
+  "minutes": 8,
+  "body": "@State gives a view its own source of truth. @Binding lets a child read and write state that its parent owns.",
+  "codeSample": "struct Parent: View {\n    @State private var isLit = false\n    var body: some View { LanternToggle(isLit: $isLit) }\n}\n\nstruct LanternToggle: View {\n    @Binding var isLit: Bool\n    var body: some View { Toggle(\"Light\", isOn: $isLit) }\n}",
+  "keyPoints": [
+    "@State is owned by the view and survives re-renders",
+    "$value passes a Binding, a read-write reference to that state",
+    "Keep one source of truth: children get bindings, not copies"
+  ],
+  "heroImageURL": "https://picsum.photos/seed/p1-state-binding/1200/800?grayscale",
+  "gallery": [
+    "https://picsum.photos/seed/p1-state-binding-1/400/400?grayscale",
+    "https://picsum.photos/seed/p1-state-binding-2/400/400?grayscale",
+    "https://picsum.photos/seed/p1-state-binding-3/400/400?grayscale",
+    "https://picsum.photos/seed/p1-state-binding-4/400/400?grayscale",
+    "https://picsum.photos/seed/p1-state-binding-5/400/400?grayscale",
+    "https://picsum.photos/seed/p1-state-binding-6/400/400?grayscale",
+    "https://picsum.photos/seed/p1-state-binding-7/400/400?grayscale",
+    "https://picsum.photos/seed/p1-state-binding-8/400/400?grayscale",
+    "https://picsum.photos/seed/p1-state-binding-9/400/400?grayscale"
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "page": 1,
+  "totalPages": 3,
+  "totalLessons": 33,
+  "nextPage": "https://raw.githubusercontent.com/vishalbhogal/Towards-iOS/claude/project-thread-0otn83/api/v1/lessons/page-2.json",
+  "lessons": [
+    {
+      "id": "p1.views-modifiers",
+      "number": 1,
+      "phaseNumber": 1,
+      "phaseTitle": "Foundations",
+      "title": "Views and modifiers",
+      "meta": "Basics · Demo",
+      "minutes": 6,
+      "thumbnailURL": "https://picsum.photos/seed/p1-views-modifiers/200/200?grayscale"
+    },
+    {
+      "id": "p1.layout",
+      "number": 2,
+      "phaseNumber": 1,
+      "phaseTitle": "Foundations",
+      "title": "Stacks and layout",
+      "meta": "Layout · Demo",
+      "minutes": 8,
+      "thumbnailURL": "https://picsum.photos/seed/p1-layout/200/200?grayscale"
+    },
+    {
+      "id": "p1.state-binding",
+      "number": 3,
+      "phaseNumber": 1,
+      "phaseTitle": "Foundations",
+      "title": "State and Binding",
+      "meta": "Data flow · Demo",
+      "minutes": 8,
+      "thumbnailURL": "https://picsum.photos/seed/p1-state-binding/200/200?grayscale"
+    },
+    {
+      "id": "p1.lists",
+      "number": 4,
+      "phaseNumber": 1,
+      "phaseTitle": "Foundations",
+      "title": "Lists and identity",
+      "meta": "Collections · Demo",
+      "minutes": 7,
+      "thumbnailURL": "https://picsum.photos/seed/p1-lists/200/200?grayscale"
+    },
+    {
+      "id": "p1.navigation",
+      "number": 5,
+      "phaseNumber": 1,
+      "phaseTitle": "Foundations",
+      "title": "Navigation",
+      "meta": "Navigation · Demo",
+      "minutes": 7,
+      "thumbnailURL": "https://picsum.photos/seed/p1-navigation/200/200?grayscale"
+    },
+    {
+      "id": "p1.codable",
+      "number": 6,
+      "phaseNumber": 1,
+      "phaseTitle": "Foundations",
+      "title": "Codable and bundle data",
+      "meta": "Data · Reading",
+      "minutes": 6,
+      "thumbnailURL": "https://picsum.photos/seed/p1-codable/200/200?grayscale"
+    },
+    {
+      "id": "p1.previews-assets",
+      "number": 7,
+      "phaseNumber": 1,
+      "phaseTitle": "Foundations",
+      "title": "Previews and assets",
+      "meta": "Tooling · Reading",
+      "minutes": 5,
+      "thumbnailURL": "https://picsum.photos/seed/p1-previews-assets/200/200?grayscale"
+    },
+    {
+      "id": "p2.observable",
+      "number": 1,
+      "phaseNumber": 2,
+      "phaseTitle": "Data flow",
+      "title": "@Observable models",
+      "meta": "State · Demo",
+      "minutes": 9,
+      "thumbnailURL": "https://picsum.photos/seed/p2-observable/200/200?grayscale"
+    },
+    {
+      "id": "p2.environment",
+      "number": 2,
+      "phaseNumber": 2,
+      "phaseTitle": "Data flow",
+      "title": "Environment injection",
+      "meta": "State · Demo",
+      "minutes": 8,
+      "thumbnailURL": "https://picsum.photos/seed/p2-environment/200/200?grayscale"
+    },
+    {
+      "id": "p2.bindable",
+      "number": 3,
+      "phaseNumber": 2,
+      "phaseTitle": "Data flow",
+      "title": "@Bindable and editing",
+      "meta": "State · Demo",
+      "minutes": 7,
+      "thumbnailURL": "https://picsum.photos/seed/p2-bindable/200/200?grayscale"
+    },
+    {
+      "id": "p2.derived-state",
+      "number": 4,
+      "phaseNumber": 2,
+      "phaseTitle": "Data flow",
+      "title": "Derived state",
+      "meta": "State · Reading",
+      "minutes": 6,
+      "thumbnailURL": "https://picsum.photos/seed/p2-derived-state/200/200?grayscale"
+    },
+    {
+      "id": "p2.preferences",
+      "number": 5,
+      "phaseNumber": 2,
+      "phaseTitle": "Data flow",
+      "title": "Preferences and anchors",
+      "meta": "Layout · Demo",
+      "minutes": 10,
+      "thumbnailURL": null
+    }
+  ]
+}

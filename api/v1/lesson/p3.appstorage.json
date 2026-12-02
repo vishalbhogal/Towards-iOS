@@ -1,0 +1,28 @@
+{
+  "id": "p3.appstorage",
+  "number": 2,
+  "phaseNumber": 3,
+  "phaseTitle": "Persistence and testing",
+  "title": "@AppStorage settings",
+  "meta": "Persistence · Demo",
+  "minutes": 5,
+  "body": "@AppStorage reads and writes a single UserDefaults value and redraws the view when it changes.",
+  "codeSample": "@AppStorage(\"showCode\") var showCode = true",
+  "keyPoints": [
+    "Small settings only",
+    "Redraws on change",
+    "Not for large or sensitive data"
+  ],
+  "heroImageURL": "https://picsum.photos/seed/p3-appstorage/1200/800?grayscale",
+  "gallery": [
+    "https://picsum.photos/seed/p3-appstorage-1/400/400?grayscale",
+    "https://picsum.photos/seed/p3-appstorage-2/400/400?grayscale",
+    "https://picsum.photos/seed/p3-appstorage-3/400/400?grayscale",
+    "https://picsum.photos/seed/p3-appstorage-4/400/400?grayscale",
+    "https://picsum.photos/seed/p3-appstorage-5/400/400?grayscale",
+    "https://picsum.photos/seed/p3-appstorage-6/400/400?grayscale",
+    "https://picsum.photos/seed/p3-appstorage-7/400/400?grayscale",
+    "https://picsum.photos/seed/p3-appstorage-8/400/400?grayscale",
+    "https://picsum.photos/seed/p3-appstorage-9/400/400?grayscale"
+  ]
+}

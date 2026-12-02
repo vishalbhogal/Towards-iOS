@@ -1,0 +1,28 @@
+{
+  "id": "p1.codable",
+  "number": 6,
+  "phaseNumber": 1,
+  "phaseTitle": "Foundations",
+  "title": "Codable and bundle data",
+  "meta": "Data · Reading",
+  "minutes": 6,
+  "body": "Codable turns JSON into Swift types. This app ships its lessons inside the bundle as lessons.json and decodes them at launch.",
+  "codeSample": "guard let url = Bundle.main.url(forResource: \"lessons\", withExtension: \"json\") else {\n    throw LessonLoadError.fileNotFound(\"lessons.json\")\n}\nlet catalog = try JSONDecoder().decode(LessonCatalog.self, from: Data(contentsOf: url))",
+  "keyPoints": [
+    "Codable is synthesized when every stored property is Codable",
+    "JSON keys must match property names unless you add CodingKeys",
+    "A DecodingError's codingPath points at the bad field"
+  ],
+  "heroImageURL": "https://picsum.photos/seed/p1-codable/1200/800?grayscale",
+  "gallery": [
+    "https://picsum.photos/seed/p1-codable-1/400/400?grayscale",
+    "https://picsum.photos/seed/p1-codable-2/400/400?grayscale",
+    "https://picsum.photos/seed/p1-codable-3/400/400?grayscale",
+    "https://picsum.photos/seed/p1-codable-4/400/400?grayscale",
+    "https://picsum.photos/seed/p1-codable-5/400/400?grayscale",
+    "https://picsum.photos/seed/p1-codable-6/400/400?grayscale",
+    "https://picsum.photos/seed/p1-codable-7/400/400?grayscale",
+    "https://picsum.photos/seed/p1-codable-8/400/400?grayscale",
+    "https://picsum.photos/seed/p1-codable-9/400/400?grayscale"
+  ]
+}

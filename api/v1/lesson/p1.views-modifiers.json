@@ -1,0 +1,28 @@
+{
+  "id": "p1.views-modifiers",
+  "number": 1,
+  "phaseNumber": 1,
+  "phaseTitle": "Foundations",
+  "title": "Views and modifiers",
+  "meta": "Basics · Demo",
+  "minutes": 6,
+  "body": "A SwiftUI view is a lightweight struct that describes a piece of UI. Each modifier wraps the view in a new view, so the order you apply them in changes the result.",
+  "codeSample": "Text(\"Hello\")\n    .padding()\n    .background(.yellow)",
+  "keyPoints": [
+    "Views are value types, cheap to create and recreate",
+    "Each modifier returns a new view that wraps the old one",
+    "Order matters: padding then background differs from background then padding"
+  ],
+  "heroImageURL": "https://picsum.photos/seed/p1-views-modifiers/1200/800?grayscale",
+  "gallery": [
+    "https://picsum.photos/seed/p1-views-modifiers-1/400/400?grayscale",
+    "https://picsum.photos/seed/p1-views-modifiers-2/400/400?grayscale",
+    "https://picsum.photos/seed/p1-views-modifiers-3/400/400?grayscale",
+    "https://picsum.photos/seed/p1-views-modifiers-4/400/400?grayscale",
+    "https://picsum.photos/seed/p1-views-modifiers-5/400/400?grayscale",
+    "https://picsum.photos/seed/p1-views-modifiers-6/400/400?grayscale",
+    "https://picsum.photos/seed/p1-views-modifiers-7/400/400?grayscale",
+    "https://picsum.photos/seed/p1-views-modifiers-8/400/400?grayscale",
+    "https://picsum.photos/seed/p1-views-modifiers-9/400/400?grayscale"
+  ]
+}

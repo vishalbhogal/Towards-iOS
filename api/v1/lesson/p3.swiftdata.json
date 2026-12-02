@@ -1,0 +1,28 @@
+{
+  "id": "p3.swiftdata",
+  "number": 1,
+  "phaseNumber": 3,
+  "phaseTitle": "Persistence and testing",
+  "title": "SwiftData basics",
+  "meta": "Persistence · Demo",
+  "minutes": 10,
+  "body": "SwiftData stores @Model classes and keeps queries in views up to date.",
+  "codeSample": "@Model final class Progress {\n    var lessonID: String\n    init(lessonID: String) { self.lessonID = lessonID }\n}",
+  "keyPoints": [
+    "@Model turns a class into a persisted type",
+    "@Query keeps views in sync",
+    "Use a ModelContainer per app"
+  ],
+  "heroImageURL": "https://picsum.photos/seed/p3-swiftdata/1200/800?grayscale",
+  "gallery": [
+    "https://picsum.photos/seed/p3-swiftdata-1/400/400?grayscale",
+    "https://picsum.photos/seed/p3-swiftdata-2/400/400?grayscale",
+    "https://picsum.photos/seed/p3-swiftdata-3/400/400?grayscale",
+    "https://picsum.photos/seed/p3-swiftdata-4/400/400?grayscale",
+    "https://picsum.photos/seed/p3-swiftdata-5/400/400?grayscale",
+    "https://picsum.photos/seed/p3-swiftdata-6/400/400?grayscale",
+    "https://picsum.photos/seed/p3-swiftdata-7/400/400?grayscale",
+    "https://picsum.photos/seed/p3-swiftdata-8/400/400?grayscale",
+    "https://picsum.photos/seed/p3-swiftdata-9/400/400?grayscale"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "p3.fakes",
+  "number": 4,
+  "phaseNumber": 3,
+  "phaseTitle": "Persistence and testing",
+  "title": "Fakes and injection",
+  "meta": "Testing · Reading",
+  "minutes": 7,
+  "body": "Depend on a protocol, not a concrete service, so tests can swap in a fake that returns, throws or waits.",
+  "codeSample": "protocol LessonService: Sendable {\n    func lessons() async throws -> [Lesson]\n}",
+  "keyPoints": [
+    "Inject through init",
+    "Fakes count their calls",
+    "Never hit the network in unit tests"
+  ],
+  "heroImageURL": "https://picsum.photos/seed/p3-fakes/1200/800?grayscale",
+  "gallery": [
+    "https://picsum.photos/seed/p3-fakes-1/400/400?grayscale",
+    "https://picsum.photos/seed/p3-fakes-2/400/400?grayscale",
+    "https://picsum.photos/seed/p3-fakes-3/400/400?grayscale",
+    "https://picsum.photos/seed/p3-fakes-4/400/400?grayscale",
+    "https://picsum.photos/seed/p3-fakes-5/400/400?grayscale",
+    "https://picsum.photos/seed/p3-fakes-6/400/400?grayscale",
+    "https://picsum.photos/seed/p3-fakes-7/400/400?grayscale",
+    "https://picsum.photos/seed/p3-fakes-8/400/400?grayscale",
+    "https://picsum.photos/seed/p3-fakes-9/400/400?grayscale"
+  ]
+}

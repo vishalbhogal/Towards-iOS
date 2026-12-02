@@ -1,0 +1,28 @@
+{
+  "id": "p1.navigation",
+  "number": 5,
+  "phaseNumber": 1,
+  "phaseTitle": "Foundations",
+  "title": "Navigation",
+  "meta": "Navigation · Demo",
+  "minutes": 7,
+  "body": "NavigationStack pushes screens by value. A NavigationLink appends a value, and navigationDestination says which view shows it.",
+  "codeSample": "NavigationStack {\n    List(lessons) { lesson in\n        NavigationLink(lesson.title, value: lesson)\n    }\n    .navigationDestination(for: Lesson.self) { LessonView(lesson: $0) }\n}",
+  "keyPoints": [
+    "Push by value instead of building the destination inline",
+    "Values you push must be Hashable",
+    "A path you own makes deep links and state restoration possible"
+  ],
+  "heroImageURL": "https://picsum.photos/seed/p1-navigation/1200/800?grayscale",
+  "gallery": [
+    "https://picsum.photos/seed/p1-navigation-1/400/400?grayscale",
+    "https://picsum.photos/seed/p1-navigation-2/400/400?grayscale",
+    "https://picsum.photos/seed/p1-navigation-3/400/400?grayscale",
+    "https://picsum.photos/seed/p1-navigation-4/400/400?grayscale",
+    "https://picsum.photos/seed/p1-navigation-5/400/400?grayscale",
+    "https://picsum.photos/seed/p1-navigation-6/400/400?grayscale",
+    "https://picsum.photos/seed/p1-navigation-7/400/400?grayscale",
+    "https://picsum.photos/seed/p1-navigation-8/400/400?grayscale",
+    "https://picsum.photos/seed/p1-navigation-9/400/400?grayscale"
+  ]
+}

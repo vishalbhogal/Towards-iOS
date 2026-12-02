@@ -1,0 +1,28 @@
+{
+  "id": "p3.swift-testing",
+  "number": 3,
+  "phaseNumber": 3,
+  "phaseTitle": "Persistence and testing",
+  "title": "Swift Testing",
+  "meta": "Testing · Demo",
+  "minutes": 9,
+  "body": "Swift Testing uses @Test functions and #expect, with parameterized tests and async support built in.",
+  "codeSample": "@Test func loadsLessons() async throws {\n    let vm = ViewModel(service: FakeService())\n    await vm.load()\n    #expect(vm.lessons.count == 3)\n}",
+  "keyPoints": [
+    "@Test and #expect",
+    "Async tests just work",
+    "Parameterize with arguments:"
+  ],
+  "heroImageURL": "https://picsum.photos/seed/p3-swift-testing/1200/800?grayscale",
+  "gallery": [
+    "https://picsum.photos/seed/p3-swift-testing-1/400/400?grayscale",
+    "https://picsum.photos/seed/p3-swift-testing-2/400/400?grayscale",
+    "https://picsum.photos/seed/p3-swift-testing-3/400/400?grayscale",
+    "https://picsum.photos/seed/p3-swift-testing-4/400/400?grayscale",
+    "https://picsum.photos/seed/p3-swift-testing-5/400/400?grayscale",
+    "https://picsum.photos/seed/p3-swift-testing-6/400/400?grayscale",
+    "https://picsum.photos/seed/p3-swift-testing-7/400/400?grayscale",
+    "https://picsum.photos/seed/p3-swift-testing-8/400/400?grayscale",
+    "https://picsum.photos/seed/p3-swift-testing-9/400/400?grayscale"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "p6.config",
+  "number": 3,
+  "phaseNumber": 6,
+  "phaseTitle": "Production and release",
+  "title": "Build configs and secrets",
+  "meta": "Release · Reading",
+  "minutes": 7,
+  "body": "Keep keys and environment URLs in xcconfig files that are not committed, never in source.",
+  "codeSample": "let base = Bundle.main.object(forInfoDictionaryKey: \"API_BASE\") as? String",
+  "keyPoints": [
+    "xcconfig per environment",
+    "Never commit secrets",
+    "Read through Info.plist"
+  ],
+  "heroImageURL": "https://picsum.photos/seed/p6-config/1200/800?grayscale",
+  "gallery": [
+    "https://picsum.photos/seed/p6-config-1/400/400?grayscale",
+    "https://picsum.photos/seed/p6-config-2/400/400?grayscale",
+    "https://picsum.photos/seed/p6-config-3/400/400?grayscale",
+    "https://picsum.photos/seed/p6-config-4/400/400?grayscale",
+    "https://picsum.photos/seed/p6-config-5/400/400?grayscale",
+    "https://picsum.photos/seed/p6-config-6/400/400?grayscale",
+    "https://picsum.photos/seed/p6-config-7/400/400?grayscale",
+    "https://picsum.photos/seed/p6-config-8/400/400?grayscale",
+    "https://picsum.photos/seed/p6-config-9/400/400?grayscale"
+  ]
+}

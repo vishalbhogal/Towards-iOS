@@ -1,0 +1,28 @@
+{
+  "id": "p4.cancellation",
+  "number": 5,
+  "phaseNumber": 4,
+  "phaseTitle": "Concurrency and quality",
+  "title": "Cancellation",
+  "meta": "Concurrency · Reading",
+  "minutes": 7,
+  "body": "Cancellation is cooperative: check Task.isCancelled or call try Task.checkCancellation() in long work.",
+  "codeSample": "for id in ids {\n    try Task.checkCancellation()\n    await load(id)\n}",
+  "keyPoints": [
+    ".task cancels on disappear",
+    "URLSession throws when cancelled",
+    "Clean up state on cancel"
+  ],
+  "heroImageURL": "https://picsum.photos/seed/p4-cancellation/1200/800?grayscale",
+  "gallery": [
+    "https://picsum.photos/seed/p4-cancellation-1/400/400?grayscale",
+    "https://picsum.photos/seed/p4-cancellation-2/400/400?grayscale",
+    "https://picsum.photos/seed/p4-cancellation-3/400/400?grayscale",
+    "https://picsum.photos/seed/p4-cancellation-4/400/400?grayscale",
+    "https://picsum.photos/seed/p4-cancellation-5/400/400?grayscale",
+    "https://picsum.photos/seed/p4-cancellation-6/400/400?grayscale",
+    "https://picsum.photos/seed/p4-cancellation-7/400/400?grayscale",
+    "https://picsum.photos/seed/p4-cancellation-8/400/400?grayscale",
+    "https://picsum.photos/seed/p4-cancellation-9/400/400?grayscale"
+  ]
+}
