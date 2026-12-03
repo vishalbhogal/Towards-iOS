@@ -24,16 +24,50 @@ extension Color {
             ? UIColor(red: 0xFF / 255, green: 0x5A / 255, blue: 0x3C / 255, alpha: 1)
             : UIColor(red: 0xC6 / 255, green: 0x2A / 255, blue: 0x12 / 255, alpha: 1)
     })
+
+    // The "Try it" card is a dark card in both modes.
+    /// Card surface. Light: #111111. Dark: #1C1C1C, so it lifts off the #111111 page.
+    static let card = dynamic(light: 0x111111, dark: 0x1C1C1C)
+    /// Demo panel inside the card. Light: #1C1C1C. Dark: #262626.
+    static let cardInset = dynamic(light: 0x1C1C1C, dark: 0x262626)
+    /// Segmented track and chip on the card. Light: #262626. Dark: #333333.
+    static let cardTrack = dynamic(light: 0x262626, dark: 0x333333)
+    /// Secondary text on the card. #A8A8A8 in both modes.
+    static let cardMuted = dynamic(light: 0xA8A8A8, dark: 0xA8A8A8)
+    /// Primary text on the card. #FFFFFF in both modes.
+    static let cardText = dynamic(light: 0xFFFFFF, dark: 0xFFFFFF)
+    /// Text on a white pill inside the card. #111111 in both modes.
+    static let cardInk = dynamic(light: 0x111111, dark: 0x111111)
+
+    private static func dynamic(light: UInt32, dark: UInt32) -> Color {
+        Color(uiColor: UIColor { traits in
+            let hex = traits.userInterfaceStyle == .dark ? dark : light
+            return UIColor(
+                red: CGFloat((hex >> 16) & 0xFF) / 255,
+                green: CGFloat((hex >> 8) & 0xFF) / 255,
+                blue: CGFloat(hex & 0xFF) / 255,
+                alpha: 1
+            )
+        })
+    }
 }
 
 extension ShapeStyle where Self == Color {
     static var signalText: Color { Color.signalText }
+    static var card: Color { Color.card }
+    static var cardInset: Color { Color.cardInset }
+    static var cardTrack: Color { Color.cardTrack }
+    static var cardMuted: Color { Color.cardMuted }
+    static var cardText: Color { Color.cardText }
+    static var cardInk: Color { Color.cardInk }
 }
 
 #Preview("Palette") {
     let swatches: [(String, Color)] = [
         ("ink", Color.ink), ("paper", Color.paper), ("signal", Color.signal),
         ("fill", Color.fill), ("line", Color.line), ("muted", Color.muted),
+        ("card", Color.card), ("cardInset", Color.cardInset), ("cardTrack", Color.cardTrack),
+        ("cardMuted", Color.cardMuted), ("cardText", Color.cardText), ("cardInk", Color.cardInk),
     ]
     return List(swatches, id: \.0) { name, color in
         HStack(spacing: 16) {
